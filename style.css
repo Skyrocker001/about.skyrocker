@@ -1,0 +1,128 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+header {
+  background-color: white; 
+}
+
+nav {
+  background-color: #142d4e; width: 100%;
+}
+nav ul {
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: center; 
+  align-items: center; 
+  gap: 30px;
+  list-style: none; 
+  margin: 0; padding: 0; 
+  
+}
+
+nav a {
+  font-family: 'montserrat', sans-serif; 
+  letter-spacing: 0.4px;
+  height: 50px; line-height: 50px;
+  color: #ffffff;
+  font-size: 15px; font-weight: 600;
+  text-decoration: none;
+}
+ 
+body {
+  background-color: white; color: black;
+}
+
+h1 {
+  color: black; font-family: 'montserrat', 
+  sans-serif; font-weight: 800; text-align: center; letter-spacing: 2px;
+}
+h2 {
+  font-weight: 700; font-size: 20px; font-family: 'montserrat', 
+  sans-serif;
+}
+
+img {
+  border-radius: 50%; width: 200px; 
+  height: 200px; object-fit: cover;
+}
+
+figure {
+  text-align: center; color: rgb(144, 63, 63);
+}
+
+.profile {background-color: #f1f5f9}
+
+footer {
+  background-color: #334155; 
+  text-align: center;
+  letter-spacing: 1px;
+  width: 100%;
+  margin: 0; padding: 0;
+  color: #ffffff;
+}
+
+table {
+    width: 100%; 
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid black;
+  }
+  th {
+    background-color: #222222; 
+    color: white; padding: 15px;
+    text-align: left;
+  }
+  td {
+    padding: 12px; border-bottom: 1px solid #ddd; 
+    color: #333333;
+  }
+  tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+
+    tbody tr:nth-child(odd) {
+      background-color: white;
+    }
+ 
+ table caption {
+  font-size: 20px; padding: 15px; 
+  color: #222222; font-weight: bold;
+  caption-side: top; text-align: center;
+}
+tbody tr:hover {
+  background-color: gray;
+}
+
+form {
+  background-color: #f5f5f5; 
+  width: 80%;
+  max-width: 500px; 
+  margin: 30px auto;
+  padding: 25px; 
+  border: 1px solid #ddd;
+  border-radius: 10px; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.connect-us {
+  background-color: #ddd; 
+  font-size: 15px; 
+  padding: 15px; 
+  color: rgb(97, 84, 8);
+  border: 1px solid rgb(40, 21, 40); 
+  border-radius: 50px;
+}
+
+button a {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  font-family: 'montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #291717;
+}
